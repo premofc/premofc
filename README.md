@@ -6,6 +6,7 @@
 Building MCP servers, developer tooling, and production LLM pipelines.
 
 [![GitHub](https://img.shields.io/badge/GitHub-premofc-090d16?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/premofc)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-premnatharumugham-090d16?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/premnatharumugham/)
 
 </div>
 
