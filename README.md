@@ -24,7 +24,7 @@ Building MCP servers, developer tooling, and production LLM pipelines.
 | :--- | :--- | :--- |
 | [**`pydebug`**](https://github.com/premofc/pydebug) | `TypeScript` | Interactive Python debugging & execution-flow studio |
 | [**`code-explainer-mcp`**](https://github.com/premofc/code-explainer-mcp) | `Python` | MCP server that extracts deterministic facts about Python code for LLM teaching |
-| [**`fert`**](https://github.com/premofc/fert) | `Python / Flask / scikit-learn` | ML-based Fertilizer Recommendation System |
+| [**`fertilizer-recommendation-ml`**](https://github.com/premofc/fertilizer-recommendation-ml) | `Python / Flask / scikit-learn` | ML-based Fertilizer Recommendation System |
 
 ---
 
