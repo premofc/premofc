@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Premnathan 👋
+# Hey, I'm Premnath A 👋
 
 **AI Systems & Full-Stack Engineer**
 Building MCP servers, developer tooling, and production LLM pipelines.
@@ -24,6 +24,7 @@ Building MCP servers, developer tooling, and production LLM pipelines.
 | :--- | :--- | :--- |
 | [**`pydebug`**](https://github.com/premofc/pydebug) | `TypeScript` | Interactive Python debugging & execution-flow studio |
 | [**`code-explainer-mcp`**](https://github.com/premofc/code-explainer-mcp) | `Python` | MCP server that extracts deterministic facts about Python code for LLM teaching |
+| [**`fert`**](https://github.com/premofc/fert) | `Python / Flask / scikit-learn` | ML-based Fertilizer Recommendation System |
 
 ---
 
